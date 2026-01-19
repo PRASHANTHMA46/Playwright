@@ -1,0 +1,51 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: GREENKART
+      - generic [ref=e8]:
+        - searchbox "Search for Vegetables and Fruits" [ref=e9]: Bro
+        - button [ref=e10] [cursor=pointer]
+      - generic [ref=e11]:
+        - link "Limited offer - FREE Core Java & QA Resume course" [ref=e12] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com/
+        - link "Top Deals" [ref=e13] [cursor=pointer]:
+          - /url: "#/offers"
+        - link "Flight Booking" [ref=e14] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com/dropdownsPractise/
+        - table [ref=e16]:
+          - rowgroup [ref=e17]:
+            - 'row "Items : 1" [ref=e18]':
+              - cell "Items" [ref=e19]
+              - cell ":" [ref=e20]
+              - cell "1" [ref=e21]:
+                - strong [ref=e22]: "1"
+            - 'row "Price : 120" [ref=e23]':
+              - cell "Price" [ref=e24]
+              - cell ":" [ref=e25]
+              - cell "120" [ref=e26]:
+                - strong [ref=e27]: "120"
+        - link "Cart" [ref=e28] [cursor=pointer]:
+          - /url: "#"
+          - img "Cart" [ref=e29]
+        - text: ₹ ₹
+  - generic [ref=e32]:
+    - img "Brocolli - 1 Kg" [ref=e34]
+    - heading "Brocolli - 1 Kg" [level=4] [ref=e35]
+    - paragraph [ref=e36]: ₹ 120
+    - generic [ref=e37]:
+      - link "–" [ref=e38] [cursor=pointer]:
+        - /url: "#"
+      - spinbutton [ref=e39]: "1"
+      - link "+" [ref=e40] [cursor=pointer]:
+        - /url: "#"
+    - button "ADD TO CART" [active] [ref=e42] [cursor=pointer]
+  - contentinfo [ref=e43]:
+    - paragraph [ref=e44]:
+      - text: © 2019
+      - strong [ref=e45]: GreenKart
+      - text: "- buy veg and fruits online"
+  - text: ₹ ₹ ₹ ₹
+```
